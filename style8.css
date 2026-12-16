@@ -1,4 +1,4 @@
-/* Basic styles for Mirrorcoat Car Detailing */
+
 
 * {
   box-sizing: border-box;
@@ -85,7 +85,7 @@ nav a:hover {
   background-color: #d99a00;
 }
 
-/* Sections */
+
 .section {
   padding: 60px 30px;
   max-width: 1000px;
@@ -103,7 +103,7 @@ nav a:hover {
   max-width: none;
 }
 
-/* Service cards */
+
 .cards {
   display: flex;
   flex-wrap: wrap;
@@ -123,7 +123,7 @@ nav a:hover {
   background-color: #eef2ff;
 }
 
-/* Pricing table */
+
 table {
   width: 100%;
   max-width: 800px;
@@ -147,7 +147,7 @@ tr:hover td {
   background-color: #eef2ff;
 }
 
-/* FAQ */
+
 details {
   border: 1px solid #cccccc;
   border-radius: 5px;
@@ -168,7 +168,7 @@ details p {
   margin: 10px 0 0 0;
 }
 
-/* Form */
+
 form {
   max-width: 500px;
   margin: 0 auto;
@@ -211,7 +211,7 @@ button:hover {
   background-color: #14285f;
 }
 
-/* Footer */
+
 footer {
   background-color: #111111;
   color: #cccccc;
